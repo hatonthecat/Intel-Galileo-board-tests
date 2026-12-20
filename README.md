@@ -250,3 +250,11 @@ And yes, when I read this, I actually agree [with him](https://news.slashdot.org
 
 Back to actually learning code. Studying the history of linux features is more illuminating than many of the newest features. More likely I am going to find a useful feature that got deprecated than one that is high performing for the smallest systems.
 
+12-20-2026
+--
+
+I tested a GPU-less RockPi S to see how well X11 forwarding could work:  https://github.com/hatonthecat/RockPiS/blob/main/README.md#956pm
+
+https://www.youtube.com/watch?v=QIwr8goi0cU
+
+This was the test I tried to accomplish with the Galileo board (along with remote desktop), but loading an old fork of Debian from the Quark repositories and expecting any working links for things like mesa/opengl was very complicated. It might already have glxgears installed, if a spin included it, but getting the ssh to work through the Arduino software, which seems to be one of the few ways to communicate with it, is a time consuming process.

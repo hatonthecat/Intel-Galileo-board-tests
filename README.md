@@ -272,3 +272,11 @@ fvwm1, 2 & 3
 https://github.com/fvwmorg/fvwm
 
  https://github.com/fvwmorg/fvwm3 
+
+notes for the future:
+--
+
+in order to get X11 forwarding to work (assuming it is supported w/o SSE2, which the Quark probably does not have), I have to config the sshd settings to allow outgoing SSH connections using nano on the Galileo debian OS. This was done on 12-19, 11 days ago ago:
+https://github.com/hatonthecat/RockPiS#956pm
+
+However I am running on a new machine, and it may take a while to get the Galileo board booted up with the distro (I might have formatted the microsd card that I was using). Note: I purchased the board January 4th, so it'd be a good thing to accomplish this before then so I can move on to other projects.

@@ -258,3 +258,17 @@ I tested a GPU-less RockPi S to see how well X11 forwarding could work:  https:/
 https://www.youtube.com/watch?v=QIwr8goi0cU
 
 This was the test I tried to accomplish with the Galileo board (along with remote desktop), but loading an old fork of Debian from the Quark repositories and expecting any working links for things like mesa/opengl was very complicated. It might already have glxgears installed, if a spin included it, but getting the ssh to work through the Arduino software, which seems to be one of the few ways to communicate with it, is a time consuming process.
+
+12-30-2026
+--
+
+fvwm1, 2 & 3
+--
+
+ fvwm-1.24r https://github.com/fvwmorg/fvwm1  https://en.wikipedia.org/wiki/FVWM 1.24
+
+ "Many Linux distributions, as a result, distributed both fvwm-1.24r and later releases of FVWM as separate programs. As of 2009, fvwm-1.24r still compiles and runs on a modern Linux system without any problems. A small number of users continue to use the older FVWM release. In late 1998 the office of FVWM maintainer was abolished and a group of volunteers conducted further development." Added as a placeholder to test varius X window managers that do not support OpenGL (SSE2/SIMD instructions- for Galileo board, or if SIMD is to be used for other instructions)
+
+https://github.com/fvwmorg/fvwm
+
+ https://github.com/fvwmorg/fvwm3 
